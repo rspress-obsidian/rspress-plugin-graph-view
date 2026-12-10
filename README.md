@@ -1,5 +1,10 @@
 # rspress-plugin-graph-view
 
+> [!IMPORTANT]
+> **The graph view is moving into [rspress-plugin-obsidian](https://github.com/rspress-obsidian/rspress-plugin-obsidian).**
+> That package is not on npm yet, so keep using this one until it is. Moving
+> over is a change of import and plugin name, described in its README.
+
 Interactive graph visualization for [Rspress](https://rspress.dev/) documentation sites. Automatically extracts internal markdown links and renders them as a navigable force-directed graph — like Obsidian's graph view for your docs.
 
 ![Version](https://img.shields.io/npm/v/rspress-plugin-graph-view)
